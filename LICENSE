@@ -1,0 +1,16 @@
+Copyright (c) 2026 FieldAssist / OnEdge.
+
+All rights reserved.
+
+This software and the accompanying IRIS SDK binary artifacts are proprietary
+and confidential. Use of this package is permitted only under a separate
+written license agreement with FieldAssist. Redistribution, sublicensing, or
+publication of any portion of this package, including the bundled
+`iris-sdk-*.aar` and associated model assets, is prohibited without prior
+written consent.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY
+ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.

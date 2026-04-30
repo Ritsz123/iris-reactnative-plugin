@@ -1,0 +1,15 @@
+.DS_Store
+.idea/
+.vscode/
+.gradle/
+android/.gradle/
+android/.kotlin/
+android/.idea/
+android/build/
+**/build/
+*.iml
+*.tsbuildinfo
+.metro-health-check*
+node_modules/
+CLAUDE.md
+.claude/

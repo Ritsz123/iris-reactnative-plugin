@@ -71,8 +71,16 @@ export function downloadModels(
   return NativeIrisSdk.downloadModels(companyId).finally(() => sub?.remove());
 }
 
-export function analyze(imageBase64: string): Promise<IrisAnalysisResult> {
-  return NativeIrisSdk.analyze(imageBase64);
+/**
+ * Run shelf analysis on a local image.
+ *
+ * @param imageUri Anything `ContentResolver.openInputStream` accepts on
+ *   Android: `file://`, `content://`, or an absolute filesystem path.
+ *   The image is decoded as ARGB_8888; downscale very large captures on
+ *   the JS side to avoid OOM.
+ */
+export function analyze(imageUri: string): Promise<IrisAnalysisResult> {
+  return NativeIrisSdk.analyze(imageUri);
 }
 
 export function clearModels(): Promise<void> {

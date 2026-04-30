@@ -1,15 +1,36 @@
 {
   "name": "iris-sdk-react-native",
   "version": "1.0.0",
-  "description": "React Native bridge for the IRIS on-device shelf analysis SDK",
+  "description": "React Native bridge for the IRIS on-device shelf analysis SDK (Android).",
   "main": "src/index.ts",
   "types": "src/index.ts",
+  "react-native": "src/index.ts",
   "files": [
     "src",
-    "android"
+    "android/build.gradle",
+    "android/src",
+    "android/libs",
+    "react-native.config.js",
+    "README.md",
+    "LICENSE"
   ],
-  "keywords": ["react-native", "android", "iris", "sdk"],
+  "keywords": [
+    "react-native",
+    "android",
+    "iris",
+    "sdk",
+    "shelf-analysis",
+    "on-device-ml",
+    "onnx"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fieldassist/iris-sdk-react-native.git"
+  },
+  "license": "UNLICENSED",
+  "private": false,
   "peerDependencies": {
+    "react": ">=18",
     "react-native": ">=0.72"
   }
 }

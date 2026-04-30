@@ -42,14 +42,13 @@ android {
 repositories {
     google()
     mavenCentral()
-    maven {
-        url uri("${project.projectDir}/libs")
-    }
 }
 
 dependencies {
-    implementation 'com.onedge.iris:iris-sdk:1.0.0'
+    implementation files("$projectDir/libs/iris-sdk-1.0.0.aar")
     implementation 'com.microsoft.onnxruntime:onnxruntime-android:1.20.0'
+    // Kotlin coroutines used by the bridge module
+    implementation 'org.jetbrains.kotlinx:kotlinx-coroutines-android:1.8.1'
     // React Native — provided by the host app
     compileOnly 'com.facebook.react:react-native:+'
 }
