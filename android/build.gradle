@@ -1,0 +1,55 @@
+buildscript {
+    ext.kotlin_version = "2.1.0"
+    repositories {
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        classpath("com.android.tools.build:gradle:8.9.1")
+        classpath("org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version")
+    }
+}
+
+apply plugin: "com.android.library"
+apply plugin: "kotlin-android"
+
+android {
+    namespace = "com.onedge.irissdk"
+    compileSdk = 36
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+
+    kotlinOptions {
+        jvmTarget = "17"
+    }
+
+    sourceSets {
+        main.java.srcDirs += "src/main/kotlin"
+    }
+
+    defaultConfig {
+        minSdk = 24
+    }
+
+    androidResources {
+        noCompress += ['onnx']
+    }
+}
+
+repositories {
+    google()
+    mavenCentral()
+    maven {
+        url uri("${project.projectDir}/libs")
+    }
+}
+
+dependencies {
+    implementation 'com.onedge.iris:iris-sdk:1.0.0'
+    implementation 'com.microsoft.onnxruntime:onnxruntime-android:1.20.0'
+    // React Native — provided by the host app
+    compileOnly 'com.facebook.react:react-native:+'
+}

@@ -1,0 +1,27 @@
+.DS_Store
+
+# Node / npm
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# TypeScript
+*.tsbuildinfo
+
+# React Native / Metro
+.metro-health-check*
+
+# Android build artifacts
+android/.gradle/
+android/build/
+android/app/build/
+*/build/
+*.apk
+*.aab
+
+# IDE / editor
+.idea/
+.vscode/
+*.iml
